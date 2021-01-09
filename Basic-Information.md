@@ -1,5 +1,3 @@
-# Basic Information
-
 Name: Mahlon Landis
 Class: 590A, Directed Fieldwork
 Professor: Laura Dushkes
